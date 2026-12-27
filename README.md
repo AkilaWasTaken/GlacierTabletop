@@ -1,5 +1,5 @@
-<div align=center>
-    <img src="./.github/banner.png" alt="GlacierTabletop, board, card and dice games for Paper and Folia" width="880">
+<div align="center">
+    <img src="./.github/thumbnail.png" alt="GlacierTabletop, board, card and dice games for Paper and Folia" width="880" />
     <br /><br />
     <p>Twelve games players can sit down to anywhere on your server, from <a href="https://glacierlabs.dev">GlacierLabs</a>.</p>
     <p>
@@ -38,20 +38,20 @@ over. There's no chest menu and no resource pack.
 
 ## Games
 
-| Game | Command | Players | How you win |
-|---|---|---|---|
-| Chess | `/chess` | 2 | Checkmate. Castling, en passant, promotion and every draw rule are in |
-| Checkers | `/checkers` | 2 | Take every piece, or leave your rival no move |
-| Four in a Row | `/fourinarow` | 2 | Drop four in a line |
-| Tic-Tac-Toe | `/tictactoe` | 2 | Three in a line |
-| Reversi | `/reversi` | 2 | Have the most discs when nobody can move |
-| Battleship | `/battleship` | 2 | Sink the whole fleet |
-| Poker | `/poker` | 2 to 6 | Take every chip. Texas Hold'em with side pots and rising blinds |
-| Rock Paper Scissors | `/rps` | 2 | Win the most rounds |
-| Pig Dice | `/pig` | 2 to 6 | Reach the target first. A one loses the turn |
-| Memory | `/memory` | 2 | Find the most pairs |
-| Dots and Boxes | `/dotsandboxes` | 2 | Close the most boxes |
-| Mancala | `/mancala` | 2 | Collect the most seeds |
+| Game | Command | Aliases | Players | How you win |
+| --- | --- | --- | --- | --- |
+| Chess | `/chess` | `tabletopchess` | 2 | Checkmate. Castling, en passant, promotion and every draw rule are in |
+| Checkers | `/checkers` | `draughts` | 2 | Take every piece, or leave your rival no move |
+| Four in a Row | `/fourinarow` | `fourrow`, `fourinrow` | 2 | Drop four in a line |
+| Tic-Tac-Toe | `/tictactoe` | `ttt`, `noughts` | 2 | Three in a line |
+| Reversi | `/reversi` | `othellogame`, `flips` | 2 | Have the most discs when nobody can move |
+| Battleship | `/battleship` | `battleships`, `sinkships` | 2 | Sink the whole fleet |
+| Poker | `/poker` | `holdem` | 2 to 6 | Take every chip. Texas Hold'em with side pots and rising blinds |
+| Rock Paper Scissors | `/rps` | `rockpaperscissors`, `roshambo` | 2 | Win the most rounds |
+| Pig Dice | `/pig` | `pigdice` | 2 to 6 | Reach the target first. A one loses the turn |
+| Memory | `/memory` | `pairs` | 2 | Find the most pairs |
+| Dots and Boxes | `/dotsandboxes` | `dots` | 2 | Close the most boxes |
+| Mancala | `/mancala` | `kalah` | 2 | Collect the most seeds |
 
 ## Requirements
 
@@ -71,24 +71,24 @@ Sneak closes the menu. Sneaking twice leaves a match.
 
 ## Commands
 
-| Command | What it does |
-|---|---|
-| `/tabletop [game]` | Opens the games screen, or one game's page. Also `/games` and `/tables`. |
-| `/<game>` | Opens that game's page, like `/chess`. |
-| `/<game> invite <player> [stake]` | Challenges someone. `250`, `1.5k` and `free` all work. |
-| `/<game> accept [player]`, `deny [player]` | Answers a challenge. |
-| `/<game> start [stake]` | Opens a table. At a table for more than two, starts the match once enough players sit. |
-| `/<game> leave` | Closes your table, gives up your seat or leaves the match. |
-| `/<game> rules` | Shows the rules in chat. |
-| `/tabletopstats [player] [game]` | Your record, or someone else's. |
-| `/tabletop place <game>`, `remove` | Staff: turns the block you look at into a table, or back. |
-| `/tabletop end <player>` | Staff: ends a player's match and returns the stakes. |
-| `/glaciertabletop [help\|modules\|status\|reload]` | Help, the module menu, status and reloads. |
+| Command | Aliases | Description |
+| --- | --- | --- |
+| `/tabletop [game]` | `games`, `tables` | Opens the games screen, or one game's page |
+| `/<game>` | | Opens that game's page, like `/chess` |
+| `/<game> invite <player> [stake]` | | Challenges someone. `250`, `1.5k` and `free` all work |
+| `/<game> accept [player]`, `deny [player]` | | Answers a challenge |
+| `/<game> start [stake]` | | Opens a table. At a table for more than two, starts the match once enough players sit |
+| `/<game> leave` | | Closes your table, gives up your seat or leaves the match |
+| `/<game> rules` | | Shows the rules in chat |
+| `/tabletopstats [player] [game]` | `gamestats`, `tabletoptop` | Your record, or someone else's |
+| `/tabletop place <game>`, `remove` | | Staff: turns the block you look at into a table, or back |
+| `/tabletop end <player>` | | Staff: ends a player's match and returns the stakes |
+| `/glaciertabletop [help\|modules\|status\|reload]` | `tabletopadmin` | Help, the module menu, status and reloads |
 
 ## Permissions
 
 | Permission | Default | Allows |
-|---|---|---|
+| --- | --- | --- |
 | `glaciertabletop.members` | everyone | Every game and every player command |
 | `glaciertabletop.play.<game>` | everyone | Playing one game, such as `glaciertabletop.play.chess` |
 | `glaciertabletop.members.tables.use` | everyone | The games screen, open tables and invites |
@@ -101,8 +101,8 @@ Sneak closes the menu. Sneaking twice leaves a match.
 
 ## Configuration
 
-| File | What's in it |
-|---|---|
+| File | Contents |
+| --- | --- |
 | `modules.yml` | Which games and features are on |
 | `modules/<game>.yml` | Turn time, match clock and the game's own options |
 | `modules/economy.yml` | The currency, stake limits and the fee |
@@ -112,21 +112,22 @@ Sneak closes the menu. Sneaking twice leaves a match.
 | `lang/en/` | Every message and every word on the screen. Copy the folder to translate it, and set `locale` |
 | `storage.yml` | SQLite, MySQL or MongoDB |
 
-The files explain their options in comments. `/glaciertabletop reload all` applies changes without a restart, except in
+Turn games and features on or off in `modules.yml` or with `/glaciertabletop modules`. The files explain their
+options in comments. `/glaciertabletop reload all` applies changes without a restart, except in
 `storage.yml`.
 
 ## Placeholders
 
-| Placeholder | What it shows |
-|---|---|
-| `%glaciertabletop_playing%` | Players in a match. |
-| `%glaciertabletop_matches%`, `tables` | Running matches, open tables. |
-| `%glaciertabletop_game%` | The game the player is in, or nothing. |
-| `%glaciertabletop_wins%`, `losses`, `draws`, `played`, `streak` | Totals over every game. Add a game for just that one: `%glaciertabletop_wins_chess%`. |
-| `%glaciertabletop_rating_<game>%` | The player's rating. |
-| `%glaciertabletop_top_<game>_<place>_name%` | A top player. `rating` and `wins` work too. |
+| Placeholder | Shows |
+| --- | --- |
+| `%glaciertabletop_playing%` | Players in a match |
+| `%glaciertabletop_matches%`, `tables` | Running matches, open tables |
+| `%glaciertabletop_game%` | The game the player is in, or nothing |
+| `%glaciertabletop_wins%`, `losses`, `draws`, `played`, `streak` | Totals over every game. Add a game for just that one: `%glaciertabletop_wins_chess%` |
+| `%glaciertabletop_rating_<game>%` | The player's rating |
+| `%glaciertabletop_top_<game>_<place>_name%` | A top player. `rating` and `wins` work too |
 
-## For developers
+## Developer API
 
 Compile against the plugin jar with `provided` scope, add GlacierTabletop to your plugin's dependencies, and ask the
 provider for the API:
@@ -141,7 +142,7 @@ GlacierTabletopProvider.getIfPresent()
 the main thread.
 
 | Event | When |
-|---|---|
+| --- | --- |
 | `GlacierTabletopMatchStartEvent` | A match starts, after its stakes are taken. Has the game, the players and the stake |
 | `GlacierTabletopMatchEndEvent` | A match ends, after its stakes are paid or returned. Has the winner, the reason and the pot |
 | `GlacierTabletopModuleEnabledEvent`, `GlacierTabletopModuleDisabledEvent` | A game or feature is turned on or off |
@@ -170,7 +171,7 @@ GlacierTabletop is under the [MIT licence](LICENSE). The jar also contains these
 licence. The texts are in [META-INF/licenses](src/main/resources/META-INF/licenses).
 
 | Library | Licence |
-|---|---|
+| --- | --- |
 | HikariCP, MongoDB Java Driver, SQLite JDBC | Apache 2.0 |
 | MySQL Connector/J | GPL 2.0 with the Universal FOSS Exception |
 | FastInv, SLF4J | MIT |
