@@ -1,0 +1,62 @@
+schema-version: 1
+
+general:
+  # Time between /glaciertabletop reload uses.
+  cooldown: 3s
+
+  permissions:
+    # Needed for "Enable All" / "Disable All" and /glaciertabletop modules <enable|disable> all.
+    enable-all: "glaciertabletop.manage.core.enableall"
+    disable-all: "glaciertabletop.manage.core.disableall"
+
+  # /glaciertabletop help
+  help:
+    # Commands shown per page.
+    per-page: 8
+    # Show each command's usage line under it.
+    show-usage: true
+    # Let players click a line to paste the command.
+    clickable: true
+    # List each subcommand's aliases next to it.
+    show-aliases: false
+
+# The /glaciertabletop modules menu. Its text lives in lang/<locale>/core.yml.
+gui:
+  # Must be a multiple of 9, between 36 and 54.
+  size: 54
+  # "AUTO" fills every content slot, or set a number.
+  items-per-page: "AUTO"
+  # Make running modules glow.
+  enabled-glow: true
+  # Show running modules with their own icon instead of materials.enabled.
+  module-icons: true
+  # Hide the page arrows when everything fits on one page.
+  hide-pager-when-single: true
+
+  filler:
+    enabled: true
+    material: "LIGHT_GRAY_STAINED_GLASS_PANE"
+    name: " "
+  border:
+    enabled: true
+    material: "GRAY_STAINED_GLASS_PANE"
+    name: " "
+
+  materials:
+    enabled: "LIGHT_BLUE_DYE"
+    disabled: "GRAY_DYE"
+    failed: "BARRIER"
+    required: "COMMAND_BLOCK"
+    overview: "COMPASS"
+    refresh: "PRISMARINE_CRYSTALS"
+    filter: "HOPPER"
+    sort: "COMPARATOR"
+    previous: "ARROW"
+    next: "ARROW"
+    close: "BARRIER"
+    enable-all: "LIGHT_BLUE_WOOL"
+    disable-all: "GRAY_WOOL"
+
+  sounds:
+    success: "UI_BUTTON_CLICK"
+    deny: "ENTITY_VILLAGER_NO"

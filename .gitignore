@@ -1,0 +1,28 @@
+# Build output
+/target/
+/out/
+dependency-reduced-pom.xml
+*.class
+/logs/
+
+# IDEs / OS
+/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+
+# Test servers: configs, databases and server ids stay private
+/run/
+/server/
+*.db
+*.log
+.env
+
+# Promo / thread assets
+/thread/

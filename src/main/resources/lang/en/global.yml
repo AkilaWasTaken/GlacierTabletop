@@ -1,0 +1,18 @@
+schema-version: 1
+
+messages:
+  no-permission: "&#E2E8F0&l✖ &#A0B4C8You don't have permission to do that."
+  must-be-player: "&#E2E8F0&l✖ &#A0B4C8Only players can run this command."
+  cooldown: "&#A0B4C8&l◷ &#94A3B8Wait &#E2E8F0{seconds}s &#94A3B8before using this again."
+  module-disabled: "&#E2E8F0&l✖ &#A0B4C8That command's module is currently disabled."
+
+  usage:
+    unknown-subcommand: "&#E2E8F0&l✖ &#A0B4C8Unknown subcommand &#E2E8F0{input}&#A0B4C8."
+    fallback: "&#E2E8F0&l✖ &#A0B4C8Missing arguments. See the command help."
+    single: "&#E2E8F0/{usage}{desc}{tags}"
+    multiple-header: "&#151F2C━&#25374D━━&#647F9C━━━━━━━━━━━━━━━━━━&#25374D━━&#151F2C━"
+    list-item: "&#E2E8F0/{usage}{desc}{tags}"
+
+    tag:
+      player: " &#647F9C[&#A0B4C8Player&#647F9C]"
+      cooldown: " &#647F9C[{seconds}s]"

@@ -1,0 +1,181 @@
+name: GlacierTabletop
+version: '${project.version}'
+main: dev.glacierlabs.glaciertabletop.GlacierTabletop
+description: Board, card and dice games played player against player on a screen in front of you
+authors: [Akila]
+website: https://glacierlabs.dev
+api-version: '1.20'
+folia-supported: true
+softdepend:
+  - Vault
+  - PlayerPoints
+  - GlacierShards
+  - PlaceholderAPI
+  - ViaVersion
+commands:
+  glaciertabletop:
+    description: Manage GlacierTabletop and its modules
+    usage: /glaciertabletop [help|modules|status|reload]
+    aliases: [ tabletopadmin ]
+  tabletop:
+    description: Pick a game, find a table or watch a match
+    usage: /tabletop [game|place|remove|end]
+    aliases: [ games, tables ]
+  tabletopstats:
+    description: See your record and the best players
+    usage: /tabletopstats [player] [game]
+    aliases: [ gamestats, tabletoptop ]
+  tictactoe:
+    description: Play Tic-Tac-Toe
+    usage: /tictactoe [invite|accept|deny|start|leave|rules]
+    aliases: [ ttt, noughts ]
+  fourinarow:
+    description: Play Four in a Row
+    usage: /fourinarow [invite|accept|deny|start|leave|rules]
+    aliases: [ fourrow, fourinrow ]
+  reversi:
+    description: Play Reversi
+    usage: /reversi [invite|accept|deny|start|leave|rules]
+    aliases: [ othellogame, flips ]
+  checkers:
+    description: Play Checkers
+    usage: /checkers [invite|accept|deny|start|leave|rules]
+    aliases: [ draughts ]
+  chess:
+    description: Play Chess
+    usage: /chess [invite|accept|deny|start|leave|rules]
+    aliases: [ tabletopchess ]
+  battleship:
+    description: Play Battleship
+    usage: /battleship [invite|accept|deny|start|leave|rules]
+    aliases: [ battleships, sinkships ]
+  rps:
+    description: Play Rock Paper Scissors
+    usage: /rps [invite|accept|deny|start|leave|rules]
+    aliases: [ rockpaperscissors, roshambo ]
+  memory:
+    description: Play Memory
+    usage: /memory [invite|accept|deny|start|leave|rules]
+    aliases: [ pairs ]
+  poker:
+    description: Play Poker
+    usage: /poker [invite|accept|deny|start|leave|rules]
+    aliases: [ holdem ]
+  mancala:
+    description: Play Mancala
+    usage: /mancala [invite|accept|deny|start|leave|rules]
+    aliases: [ kalah ]
+  dotsandboxes:
+    description: Play Dots and Boxes
+    usage: /dotsandboxes [invite|accept|deny|start|leave|rules]
+    aliases: [ dots ]
+  pig:
+    description: Play Pig Dice
+    usage: /pig [invite|accept|deny|start|leave|rules]
+    aliases: [ pigdice ]
+permissions:
+  glaciertabletop.admin:
+    description: Grants every GlacierTabletop command and management permission.
+    default: op
+    children:
+      glaciertabletop.members: true
+      glaciertabletop.manage.core.modules: true
+      glaciertabletop.manage.core.status: true
+      glaciertabletop.manage.core.reload: true
+      glaciertabletop.manage.core.enableall: true
+      glaciertabletop.manage.core.disableall: true
+      glaciertabletop.manage.tables.edit: true
+      glaciertabletop.manage.tables.end: true
+  glaciertabletop.members:
+    description: Grants every player command and every game. Given to everyone by default.
+    default: true
+    children:
+      glaciertabletop.members.core.use: true
+      glaciertabletop.members.core.help: true
+      glaciertabletop.members.tables.use: true
+      glaciertabletop.members.tables.spectate: true
+      glaciertabletop.members.stats.use: true
+      glaciertabletop.play.tictactoe: true
+      glaciertabletop.play.fourinarow: true
+      glaciertabletop.play.reversi: true
+      glaciertabletop.play.checkers: true
+      glaciertabletop.play.chess: true
+      glaciertabletop.play.battleship: true
+      glaciertabletop.play.rps: true
+      glaciertabletop.play.mancala: true
+      glaciertabletop.play.poker: true
+      glaciertabletop.play.memory: true
+      glaciertabletop.play.dotsandboxes: true
+      glaciertabletop.play.pig: true
+  glaciertabletop.members.core.use:
+    description: Allows use of /glaciertabletop.
+    default: true
+  glaciertabletop.members.core.help:
+    description: Allows viewing the command list with /glaciertabletop help.
+    default: true
+  glaciertabletop.members.tables.use:
+    description: Allows opening the games menu, lobbies and invites.
+    default: true
+  glaciertabletop.members.tables.spectate:
+    description: Allows watching matches other players are in.
+    default: true
+  glaciertabletop.members.stats.use:
+    description: Allows viewing records and the best players.
+    default: true
+  glaciertabletop.play.tictactoe:
+    description: Allows playing Tic-Tac-Toe.
+    default: true
+  glaciertabletop.play.fourinarow:
+    description: Allows playing Four in a Row.
+    default: true
+  glaciertabletop.play.reversi:
+    description: Allows playing Reversi.
+    default: true
+  glaciertabletop.play.checkers:
+    description: Allows playing Checkers.
+    default: true
+  glaciertabletop.play.chess:
+    description: Allows playing Chess.
+    default: true
+  glaciertabletop.play.battleship:
+    description: Allows playing Battleship.
+    default: true
+  glaciertabletop.play.rps:
+    description: Allows playing Rock Paper Scissors.
+    default: true
+  glaciertabletop.play.poker:
+    description: Allows playing Poker.
+    default: true
+  glaciertabletop.play.memory:
+    description: Allows playing Memory.
+    default: true
+  glaciertabletop.play.mancala:
+    description: Allows playing Mancala.
+    default: true
+  glaciertabletop.play.dotsandboxes:
+    description: Allows playing Dots and Boxes.
+    default: true
+  glaciertabletop.play.pig:
+    description: Allows playing Pig Dice.
+    default: true
+  glaciertabletop.manage.core.modules:
+    description: Allows turning modules on and off.
+    default: op
+  glaciertabletop.manage.core.status:
+    description: Allows viewing module status and errors.
+    default: op
+  glaciertabletop.manage.core.reload:
+    description: Allows reloading settings, language files and modules.
+    default: op
+  glaciertabletop.manage.core.enableall:
+    description: Allows turning every module on at once.
+    default: op
+  glaciertabletop.manage.core.disableall:
+    description: Allows turning every optional module off at once.
+    default: op
+  glaciertabletop.manage.tables.edit:
+    description: Allows placing and removing tables in the world.
+    default: op
+  glaciertabletop.manage.tables.end:
+    description: Allows ending any running match and refunding its stakes.
+    default: op

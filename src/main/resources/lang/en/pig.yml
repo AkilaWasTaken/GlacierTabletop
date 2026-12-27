@@ -1,0 +1,24 @@
+schema-version: 1
+
+messages:
+  name: "Pig Dice"
+  description:
+    - "Push your luck with up to six players."
+  rules:
+    - "Roll as often as you like and add each roll to your turn total."
+    - "Roll a 1 and you lose the turn total."
+    - "Hold to bank it. First to the target wins."
+  screen:
+    points: "{points} {points|point|points}"
+    left: "Left the table"
+    watching: "Watching the table"
+    your-move: "Roll the die"
+    risk: "{points} at risk · roll or hold"
+    waiting: "Waiting for {name}"
+    pot: "Turn total {points}"
+    bust: "{name} rolled a 1"
+    roll: "Roll"
+    hold: "Bank {points}"
+    target: "First to {points}"
+    goal: "Bank points, avoid ones"
+    tip: "Greed rolls ones"

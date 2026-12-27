@@ -1,0 +1,103 @@
+schema-version: 1
+
+messages:
+  player-only: "&#E2E8F0&l✖ &#A0B4C8Only players can run this command."
+  unknown-module: "&#E2E8F0&l✖ &#A0B4C8No module matches &#E2E8F0{module}&#A0B4C8. See &#E2E8F0/glaciertabletop status&#A0B4C8."
+  modules:
+    enabled: "&#A0B4C8&l✔ &#94A3B8Enabled &#E2E8F0{module}&#A0B4C8."
+    disabled: "&#A0B4C8&l✔ &#94A3B8Disabled &#E2E8F0{module}&#A0B4C8."
+    already-enabled: "&#E2E8F0&l⚠ &#E2E8F0{module} &#A0B4C8is already running."
+    already-disabled: "&#E2E8F0&l⚠ &#E2E8F0{module} &#A0B4C8is already off."
+    required: "&#E2E8F0&l⚠ &#E2E8F0{module} &#A0B4C8is required and always runs."
+    failed: "&#E2E8F0&l✖ &#E2E8F0{module} &#A0B4C8couldn't start. Check the console."
+    enabled-all: "&#A0B4C8&l✔ &#94A3B8Started &#E2E8F0{count} &#A0B4C8{count|module|modules}."
+    disabled-all: "&#A0B4C8&l✔ &#94A3B8Stopped &#E2E8F0{count} &#A0B4C8{count|module|modules}."
+  status:
+    header: "&#A0B4C8&l✦ GlacierTabletop &#647F9C» &#E2E8F0{running}&#647F9C/&#E2E8F0{total} &#94A3B8modules running"
+    environment: "&#94A3B8Version &#647F9C» &#E2E8F0{version} &#647F9C| &#94A3B8Server &#647F9C» &#E2E8F0{platform} &#647F9C| &#94A3B8Language &#647F9C» &#E2E8F0{locale}"
+    module: "&#647F9C • {state} &#E2E8F0{name} &#647F9C(&#94A3B8{id}&#647F9C) &#94A3B8v{version}{required}"
+    hover: "&#94A3B8{description}\n&#A0B4C8Click &#647F9C» &#94A3B8Details"
+    detail-header: "&#A0B4C8&l{name} &#647F9C» {state}{required}"
+    description: "&#94A3B8{description}"
+    version: "&#94A3B8Version &#647F9C» &#E2E8F0{version} &#647F9C(&#94A3B8{id}&#647F9C)"
+    commands: "&#94A3B8Commands &#647F9C» &#E2E8F0{commands}"
+    no-commands: "&#94A3B8Commands &#647F9C» &#647F9Cnone"
+    failure: "&#94A3B8Error &#647F9C» &#E2E8F0{reason}"
+    required: " &#647F9C(required)"
+    state:
+      running: "&#A0B4C8&l✔ &#94A3B8Running"
+      stopped: "&#94A3B8○ Stopped"
+      failed: "&#E2E8F0&l✖ &#A0B4C8Failed"
+  reload:
+    success: "&#A0B4C8&l✔ &#94A3B8Reloaded &#E2E8F0{module}&#A0B4C8."
+    all: "&#A0B4C8&l✔ &#94A3B8Reloaded settings, language files and &#E2E8F0{count} &#A0B4C8{count|module|modules}."
+    partial: "&#E2E8F0&l⚠ &#A0B4C8Reloaded, but these modules failed &#647F9C» &#E2E8F0{modules}"
+    disabled: "&#E2E8F0&l⚠ &#E2E8F0{module} &#A0B4C8is off. Turn it on to load its configuration."
+    required: "&#E2E8F0&l⚠ &#A0B4C8Core can only be reloaded by restarting the server."
+    failed: "&#E2E8F0&l✖ &#A0B4C8Couldn't reload &#E2E8F0{module}&#A0B4C8. Check the console."
+  help:
+    header: "&#A0B4C8&l✦ GlacierTabletop &#647F9C» &#E2E8F0Help"
+    header-module: "&#A0B4C8&l✦ GlacierTabletop &#647F9C» &#E2E8F0{module} &#94A3B8Help"
+    command: "&#E2E8F0/{label}{description}"
+    command-description: " &#647F9C» &#94A3B8{description}"
+    subcommand: "&#647F9C • &#E2E8F0{sub} &#647F9C» &#94A3B8{description}{aliases}"
+    aliases: " &#647F9C(&#94A3B8{aliases}&#647F9C)"
+    usage: "&#647F9C   ↳ &#94A3B8/{label} {usage}"
+    hover: "&#A0B4C8Click &#647F9C» &#94A3B8Paste &#E2E8F0{command}"
+    previous: "&#A0B4C8« Previous"
+    previous-none: "&#647F9C« Previous"
+    next: "&#A0B4C8Next »"
+    next-none: "&#647F9CNext »"
+    page: " &#647F9C─── &#94A3B8Page &#E2E8F0{page}&#647F9C/&#E2E8F0{pages} &#647F9C─── "
+    page-hover: "&#A0B4C8Click &#647F9C» &#94A3B8Open page &#E2E8F0{page}"
+    empty: "&#E2E8F0&l✖ &#A0B4C8No commands available."
+  gui:
+    title: "&#A0B4C8&l✦ GlacierTabletop &#647F9C» &#E2E8F0Modules"
+    module-name: "&#A0B4C8{name} &#647F9C» {state}"
+    module-lore:
+      - "&#94A3B8{description}"
+      - "&#94A3B8Version &#647F9C» &#E2E8F0{version}"
+    toggle-lore:
+      - ""
+      - "&#A0B4C8Left-click &#647F9C» &#94A3B8Turn on or off"
+      - "&#A0B4C8Right-click &#647F9C» &#94A3B8Details in chat"
+    required-lore:
+      - ""
+      - "&#647F9CRequired, always running."
+      - "&#A0B4C8Right-click &#647F9C» &#94A3B8Details in chat"
+    failed-lore:
+      - ""
+      - "&#94A3B8Error &#647F9C» &#E2E8F0{reason}"
+      - "&#A0B4C8Left-click &#647F9C» &#94A3B8Try again"
+      - "&#A0B4C8Right-click &#647F9C» &#94A3B8Details in chat"
+    overview-name: "&#A0B4C8&lModule Overview"
+    overview-lore:
+      - "&#94A3B8Running &#647F9C» &#A0B4C8{running}  &#94A3B8Stopped &#647F9C» &#94A3B8{stopped}  &#94A3B8Failed &#647F9C» &#E2E8F0{failed}"
+      - "&#94A3B8Filter &#647F9C» &#E2E8F0{filter}  &#94A3B8Sort &#647F9C» &#E2E8F0{sort}"
+      - "&#94A3B8Page &#E2E8F0{page}&#647F9C/&#E2E8F0{pages}"
+    refresh-name: "&#A0B4C8Refresh"
+    refresh-lore:
+      - "&#94A3B8Read every module's state again."
+    filter-name: "&#A0B4C8Filter &#647F9C» &#E2E8F0{filter}"
+    filter-lore:
+      - "&#A0B4C8Click &#647F9C» &#94A3B8All, Running, Stopped, Failed"
+    filters:
+      all: "All"
+      running: "Running"
+      stopped: "Stopped"
+      failed: "Failed"
+    sort-name: "&#A0B4C8Sort &#647F9C» &#E2E8F0{sort}"
+    sort-lore:
+      - "&#A0B4C8Click &#647F9C» &#94A3B8Sort by state or name"
+    sorts:
+      state: "State"
+      name: "Name"
+    previous: "&#A0B4C8&lPrevious Page"
+    next: "&#A0B4C8&lNext Page"
+    close: "&#E2E8F0&lClose"
+    enable-all-name: "&#A0B4C8&lEnable All"
+    enable-all-lore:
+      - "&#94A3B8Start every module that is off."
+    disable-all-name: "&#E2E8F0&lDisable All"
+    disable-all-lore:
+      - "&#94A3B8Stop every optional module."

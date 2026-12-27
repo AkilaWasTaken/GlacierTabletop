@@ -1,0 +1,11 @@
+schema-version: 1
+
+messages:
+  header: "&#A0B4C8&l✦ {player} &#647F9C» &#94A3B8Tabletop record"
+  line: "&#647F9C • &#E2E8F0{game} &#647F9C» &#E2E8F0{wins}W &#647F9C{losses}L &#94A3B8{draws}D &#647F9C| &#94A3B8Win rate &#E2E8F0{rate} &#647F9C| &#94A3B8Rating &#E2E8F0{rating}"
+  none: "&#647F9C • &#94A3B8No games played yet."
+  usage: "&#A0B4C8&l✦ &#94A3B8Use &#E2E8F0/tabletopstats <player> &#647F9C[&#94A3B8game&#647F9C]"
+  unknown-player: "&#E2E8F0&l✖ &#A0B4C8No player called &#E2E8F0{player} &#A0B4C8has joined."
+  unknown-game: "&#E2E8F0&l✖ &#A0B4C8No game is called &#E2E8F0{game}&#A0B4C8."
+  rating-up: "&#A0B4C8&l✦ &#94A3B8Rating &#E2E8F0+{change}"
+  rating-down: "&#A0B4C8&l✦ &#94A3B8Rating &#647F9C-{change}"

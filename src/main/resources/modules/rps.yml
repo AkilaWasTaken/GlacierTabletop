@@ -1,0 +1,12 @@
+schema-version: 1
+
+# Time each player gets per turn. Miss it once and a move is played for you; miss two in a row and you lose.
+turn-time: 15s
+# Each player's total clock for the whole match. 0 = off.
+total-time: 0s
+# Let players offer a draw.
+draw-offers: false
+# Item that spins above this game's tables in the world.
+icon: "SHEARS"
+# Rounds in a match. Odd numbers up to 11.
+best-of: 3

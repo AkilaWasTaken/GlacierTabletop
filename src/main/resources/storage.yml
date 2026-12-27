@@ -1,0 +1,43 @@
+schema-version: 1
+
+# Where game data is saved: records, ratings, open stakes and tables placed in
+# the world. sqlite, mysql (MariaDB works too) or mongodb. Use mysql or mongodb
+# to share records between servers.
+#
+# Switching backend doesn't copy your existing data over.
+backend: sqlite
+
+sqlite:
+  # Inside plugins/GlacierTabletop/.
+  file: storage.db
+
+mysql:
+  host: localhost
+  port: 3306
+  database: glaciertabletop
+  username: root
+  password: ""
+  use-ssl: false
+  # How many connections to keep open.
+  pool-size: 6
+
+mongodb:
+  # If you set a full URI (mongodb://... or mongodb+srv://...), the settings
+  # below are ignored.
+  connection-uri: ""
+  host: localhost
+  port: 27017
+  database: glaciertabletop
+  # Leave empty if your server has no login.
+  username: ""
+  password: ""
+  auth-database: admin
+  # Only used with host/port. Put these in the URI instead if you use one.
+  pool:
+    max-size: 20
+    min-size: 0
+    max-idle-time: 10m
+  timeouts:
+    connect: 10s
+    read: 30s
+    server-selection: 10s

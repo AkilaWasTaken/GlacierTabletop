@@ -1,0 +1,33 @@
+schema-version: 1
+
+messages:
+  name: "Battleship"
+  description:
+    - "Hide your fleet and hunt theirs."
+  rules:
+    - "Place five ships on your grid."
+    - "Take turns firing at the enemy grid."
+    - "A hit lets you fire again."
+    - "Sink the whole fleet to win."
+  screen:
+    scatter: "Random"
+    sea-of: "{name}'s waters"
+    is-ready: "Ready"
+    is-placing: "Placing ships"
+    afloat: "{count} {count|ship|ships} afloat"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    own-grid: "Your fleet"
+    target-grid: "Enemy waters"
+    rotate-down: "Rotate: down"
+    rotate-across: "Rotate: across"
+    reset: "Reset"
+    ready: "Ready"
+    waiting-placement: "Waiting for {name} to place"
+    all-placed: "All placed, click Ready"
+    place: "Place your {length}-long ship"
+    fire: "Fire at enemy waters"
+    goal: "Sink the whole fleet"
+    hit-again: "A hit fires again"
+    fleet: "Fleet: 5 4 3 3 2"

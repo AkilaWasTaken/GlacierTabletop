@@ -1,0 +1,10 @@
+schema-version: 1
+
+# Time each player gets per turn. Miss it once and a move is played for you; miss two in a row and you lose.
+turn-time: 25s
+# Each player's total clock for the whole match. 0 = off.
+total-time: 0s
+# Let players offer a draw.
+draw-offers: true
+# Item that spins above this game's tables in the world.
+icon: "BLUE_GLAZED_TERRACOTTA"

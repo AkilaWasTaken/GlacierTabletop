@@ -1,0 +1,20 @@
+schema-version: 1
+
+# Time each player gets to act. A missed turn checks or folds for you; miss two betting turns and you leave the table.
+turn-time: 30s
+# Each player's total clock for the whole match. 0 = off.
+total-time: 0s
+# Let players offer a draw.
+draw-offers: false
+# Item that spins above this game's tables in the world.
+icon: "GOLD_NUGGET"
+# Chips every player starts with. These are table chips, not money: the stake is the buy-in and the winner takes the pot.
+start-chips: 1000
+# Opening big blind. The small blind is half of it.
+big-blind: 20
+# Blinds rise by half after this many hands. 0 = never.
+blinds-up-every: 6
+# After this many hands the chip leader wins.
+max-hands: 40
+# Most players at one table, 2 to 6.
+max-seats: 6

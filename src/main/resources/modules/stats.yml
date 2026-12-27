@@ -1,0 +1,7 @@
+schema-version: 1
+
+rating:
+  # Rating every player starts each game with.
+  start: 1000
+  # How far one match moves a rating. Higher = faster swings.
+  k-factor: 32

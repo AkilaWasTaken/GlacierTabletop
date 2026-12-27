@@ -1,0 +1,29 @@
+schema-version: 1
+
+messages:
+  name: "Rock Paper Scissors"
+  description:
+    - "Quick hands, best of three."
+  rules:
+    - "Both players pick at the same time."
+    - "Rock beats scissors, scissors beat paper, paper beats rock."
+    - "Win the most rounds to take the match."
+  screen:
+    round-taken: "{name} took the round"
+    wins: "{count} won"
+    goal: "Win the most rounds"
+    beats: "Rock beats scissors, scissors beat paper, paper beats rock"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    round: "Round {round} · first to {target}"
+    tie: "Tie"
+    round-won: "You took the round"
+    round-lost: "They took the round"
+    first-round: "Pick your hand"
+    they-picked: "Ready"
+    pick: "Pick a hand"
+    hand:
+      "0": "Rock"
+      "1": "Paper"
+      "2": "Scissors"

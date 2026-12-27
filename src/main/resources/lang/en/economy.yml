@@ -1,0 +1,5 @@
+schema-version: 1
+
+messages:
+  won: "&#A0B4C8&l✔ &#94A3B8You won &#E2E8F0{amount}&#94A3B8."
+  returned: "&#A0B4C8&l✔ &#94A3B8Your &#E2E8F0{amount} &#94A3B8stake was returned."

@@ -1,0 +1,21 @@
+schema-version: 1
+
+# true = on, false = off. You can also toggle these in-game with /glaciertabletop modules.
+# Core is always on, so it isn't listed. Every game needs Tables to be on.
+# Economy only matters for staked tables: off, and every table plays free.
+modules:
+  economy: true
+  tables: true
+  stats: true
+  tictactoe: true
+  fourinarow: true
+  reversi: true
+  checkers: true
+  chess: true
+  battleship: true
+  rps: true
+  mancala: true
+  poker: true
+  pig: true
+  memory: true
+  dotsandboxes: true

@@ -1,0 +1,18 @@
+schema-version: 1
+
+messages:
+  name: "Dots and Boxes"
+  description:
+    - "Draw lines, close boxes, claim the grid."
+  rules:
+    - "Take turns drawing one line between two dots."
+    - "Close the fourth side of a box to claim it and draw again."
+    - "Most boxes when the grid is full wins."
+  screen:
+    boxes: "{count} {count|box|boxes}"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Claim the most boxes"
+    tip: "Avoid drawing the third side"
+    again: "Box claimed, draw again"

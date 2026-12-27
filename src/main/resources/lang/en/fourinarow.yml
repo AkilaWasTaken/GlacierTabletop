@@ -1,0 +1,16 @@
+schema-version: 1
+
+messages:
+  name: "Four in a Row"
+  description:
+    - "Drop discs and line up four."
+  rules:
+    - "Click a column to drop a disc."
+    - "Four in a row in any direction wins."
+    - "A full grid is a draw."
+  screen:
+    discs: "Discs"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Line up four discs"

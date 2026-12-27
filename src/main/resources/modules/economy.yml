@@ -1,0 +1,26 @@
+schema-version: 1
+
+# What stakes are paid in.
+#   auto          - the first one installed: GlacierShards, then Vault, then PlayerPoints
+#   glaciershards - shards from GlacierShards
+#   vault         - money from any Vault economy
+#   playerpoints  - points from PlayerPoints
+#   none          - no stakes; every table plays free
+provider: auto
+
+stakes:
+  # Smallest and largest stake one player can put down.
+  min: 10
+  max: 100000
+  # Higher limits for ranks. A player gets the largest one they have permission for.
+  limits:
+    - permission: "glaciertabletop.stakes.vip"
+      max: 500000
+
+fee:
+  # Share of the pot the server keeps from the winner, in percent. 0 = no fee.
+  percent: 0
+  # Lower fees for ranks. A player pays the smallest one they have permission for.
+  ranks:
+    - permission: "glaciertabletop.fee.vip"
+      percent: 0

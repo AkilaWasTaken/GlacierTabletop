@@ -1,0 +1,18 @@
+schema-version: 1
+
+messages:
+  name: "Reversi"
+  description:
+    - "Trap discs between yours to turn them."
+  rules:
+    - "Place a disc so it traps a line of rival discs."
+    - "Trapped discs turn your colour."
+    - "No move? Your turn is skipped."
+    - "Most discs at the end wins."
+  screen:
+    discs: "{count} {count|disc|discs}"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Own the most discs"
+    passed: "{name} had no move"

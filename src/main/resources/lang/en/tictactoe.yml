@@ -1,0 +1,17 @@
+schema-version: 1
+
+messages:
+  name: "Tic-Tac-Toe"
+  description:
+    - "Three marks in a line, fast and simple."
+  rules:
+    - "Take turns placing your mark."
+    - "Three in a row, column or diagonal wins."
+    - "A full board with no line is a draw."
+  screen:
+    crosses: "Crosses"
+    rings: "Rings"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Three in a line wins"

@@ -1,0 +1,20 @@
+schema-version: 1
+
+messages:
+  name: "Memory"
+  description:
+    - "Find more matching pairs."
+  rules:
+    - "Flip two cards each turn."
+    - "Find a pair and you keep it and go again."
+    - "Miss and both cards stay up for a moment so everyone sees them."
+    - "Most pairs wins."
+  screen:
+    pairs: "{count} {count|pair|pairs}"
+    watching: "Watching the match"
+    your-move: "Flip a card"
+    second: "Flip a second card"
+    again: "Pair found, go again · {count} in a row"
+    waiting: "Waiting for {name}"
+    goal: "Find the most pairs"
+    tip: "Watch what the other player flips"

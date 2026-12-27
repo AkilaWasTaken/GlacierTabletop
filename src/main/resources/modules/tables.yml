@@ -1,0 +1,13 @@
+schema-version: 1
+
+# How long an open table waits for a second player before it closes.
+open-table-expiry: 5m
+# How long a player has to accept an invite.
+invite-expiry: 60s
+# Tell everyone who can play when someone opens a table. They can click the line to join.
+announce-open-tables: true
+
+# Players in a match can't be hurt or targeted by mobs until they leave the screen. Falling into the void still counts.
+safe-while-playing: true
+# After a fight with another player, how long to wait before sitting down. 0s = off.
+combat-wait: 10s

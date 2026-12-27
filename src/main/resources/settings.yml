@@ -1,0 +1,18 @@
+schema-version: 1
+
+# Language folder to load messages from (lang/<locale>/). Anything missing
+# from a translation falls back to English.
+locale: en
+
+# Frosted Steel defaults in modules/ and lang/. Use &#RRGGBB to set text colors.
+# Primary #A0B4C8 · Secondary #647F9C · Highlight #E2E8F0
+# Dark accent #25374D · Surface #151F2C · Muted text #94A3B8
+# Highlights pick out values and urgent markers. Muted steel is for supporting text.
+# The frame and dividers use slate tones. Statuses use symbols and labels.
+# ✔ success · ✖ error · ⚠ warning · ✦ information · ◷ cooldown
+
+# How every module writes dates and times (Java DateTimeFormatter pattern).
+date-format: "yyyy-MM-dd HH:mm"
+# Time zone for those dates, such as "UTC" or "Europe/Berlin".
+# Empty uses the server's time zone.
+time-zone: ""

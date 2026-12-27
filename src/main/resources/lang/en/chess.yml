@@ -1,0 +1,20 @@
+schema-version: 1
+
+messages:
+  name: "Chess"
+  description:
+    - "The classic, with the full rules."
+  rules:
+    - "Standard chess rules apply."
+    - "Click a piece, then a highlighted square."
+    - "Checkmate wins; stalemate is a draw."
+  screen:
+    white: "White"
+    black: "Black"
+    goal: "Trap the king"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    check: "Check!"
+    promote: "Pick a piece to promote to"
+    pick-target: "Pick where to move"

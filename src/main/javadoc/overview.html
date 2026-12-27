@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlacierTabletop API</title>
+</head>
+<body>
+<p>
+    GlacierTabletop exposes its games, open tables and player stats, plus
+    Bukkit events for matches starting and ending.
+</p>
+<p>
+    Resolve the entry point through <code>GlacierTabletopProvider</code>. It uses
+    Bukkit's service registry, so integrations never need an internal manager
+    or plugin singleton.
+</p>
+<p>
+    The API ships in the normal GlacierTabletop JAR. Compile against that JAR as a
+    provided dependency; server owners install only GlacierTabletop.
+</p>
+<p>
+    For optional support, check that the GlacierTabletop plugin is present before
+    loading any class that references this API. A soft dependency does not
+    make GlacierTabletop classes available when the plugin is absent.
+</p>
+</body>
+</html>

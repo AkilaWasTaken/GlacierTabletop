@@ -1,0 +1,20 @@
+schema-version: 1
+
+messages:
+  name: "Checkers"
+  description:
+    - "Jump, capture and crown your pieces."
+  rules:
+    - "Pieces move diagonally forward."
+    - "Jumping a piece captures it; captures are forced."
+    - "Reach the far row to crown a king."
+    - "Take every piece or leave no moves to win."
+  screen:
+    pieces: "{count} left"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Take every piece"
+    forced: "Captures are forced"
+    keep-jumping: "Keep jumping"
+    pick-target: "Pick where to move"

@@ -1,0 +1,20 @@
+schema-version: 1
+
+messages:
+  name: "Mancala"
+  description:
+    - "Sow seeds and fill your store."
+  rules:
+    - "Pick one of your pits to sow its seeds to the right."
+    - "A last seed in your store gives another turn."
+    - "A last seed in your own empty pit captures the pit across."
+    - "When a side runs out, most seeds stored wins."
+  screen:
+    stored: "{count} stored"
+    watching: "Watching the match"
+    your-move: "Your move"
+    waiting: "Waiting for {name}"
+    goal: "Fill your store"
+    tip: "End in your store to go again"
+    again: "Landed in your store, go again"
+    captured: "Captured {count} {count|seed|seeds}"
