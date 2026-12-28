@@ -5,6 +5,8 @@
     <p>
         <a href="https://builtbybit.com/resources/glaciertabletop-games-in-minecraft.149833/"><strong>Download free on BuiltByBit</strong></a>
         ·
+        <a href="https://www.spigotmc.org/resources/chess-poker-and-10-more-games-in-minecraft-glaciertabletop-paper-folia.142091/"><strong>SpigotMC</strong></a>
+        ·
         <a href="https://glacierlabs.dev/docs/tabletop/introduction"><strong>Documentation</strong></a>
         ·
         <a href="https://glacierlabs.dev"><strong>glacierlabs.dev</strong></a>
@@ -64,7 +66,7 @@ over. There's no chest menu and no resource pack.
 
 ## Installation
 
-1. Download `GlacierTabletop-1.0.0.jar` from [BuiltByBit](https://builtbybit.com/resources/glaciertabletop-games-in-minecraft.149833/), put it in `plugins/` and start the server.
+1. Download `GlacierTabletop-1.0.0.jar` from [BuiltByBit](https://builtbybit.com/resources/glaciertabletop-games-in-minecraft.149833/) or [SpigotMC](https://www.spigotmc.org/resources/chess-poker-and-10-more-games-in-minecraft-glaciertabletop-paper-folia.142091/), put it in `plugins/` and start the server.
 2. Type `/games`, look at a game and click it.
 3. Pick a stake and click **Open a table**, or click a player nearby to challenge them.
 4. To put a table in your spawn, look at a block and type `/tabletop place chess`.
